@@ -1,0 +1,2 @@
+- Term Of Service
+- Privacy Policy
