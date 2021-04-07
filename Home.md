@@ -1,2 +1,2 @@
-- Term Of Service
+- [Term Of Service](https://github.com/beomjo/white-noise-player/wiki/Term-of-Service)
 - Privacy Policy
